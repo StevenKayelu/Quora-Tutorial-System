@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://api.quoratutorialsystem.academy/api/$1"
+      "destination": "https://api.quoratuition.com/api/$1"
     },
     {
       "source": "/(.*)",
